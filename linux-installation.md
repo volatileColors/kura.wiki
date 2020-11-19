@@ -1,7 +1,7 @@
 ## Requirements
 
 * Python (Version > 3.6)
-* SQLite
+* Postgresql
 * ElasticSearch (Optional)
 * Git
 * `virtualenv` package to create virtual environment (optional but recommended)
